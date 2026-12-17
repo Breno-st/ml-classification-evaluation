@@ -12,8 +12,9 @@ own package [ds_utils](https://github.com/Breno-st/ds_utils).
 
 ## Data
 
-`train1.rar`, `train2.rar` and `test.rar` hold the competition data (Git LFS). `comp.csv` is a
-small result file. Intermediate files are not kept; they are rebuilt by the notebook.
+The competition data (`train1`, `train2` and `test`, about 470 MB compressed) is not stored in this
+repository. It is meant to be hosted separately and the link added here. `comp.csv` is a small
+result file. Intermediate files are not kept; the notebook rebuilds them.
 
 ## Status
 
