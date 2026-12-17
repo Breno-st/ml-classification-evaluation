@@ -134,3 +134,10 @@ Y_train.csv
 Report_Task_5_Competition.pdf
 predictions(Breno).csv
 
+
+# local-only
+.DS_Store
+__MACOSX/
+nenv/
+.vscode/
+*.pkl
